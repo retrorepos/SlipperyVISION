@@ -97,7 +97,7 @@ int main() {
     invertLine(5);
     invertLine(6);
     print(0, 11, "PAL generator + terminal");
-    print(0, 13, "github.com/slipperyseal/");
+    print(1, 13, "github.com/retrorepos/");
     print((24-7)/2, 17, "\xc1  \xd8  \xd3  \xda");
 
     print(0, 22, "READY.");
